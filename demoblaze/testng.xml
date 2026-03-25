@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name = "browser" value ="edge">
+</parameter>
+  <test thread-count="5" name="Test">
+    <classes>
+    
+      <class name="demo_case.Reg_Tc1"/>
+      <class name="demo_case.login_Tc2"/>
+      <class name="demo_case.Phone_Tc3"/>
+      <class name="demo_case.cart_Tc4"/>
+      <class name="demo_case.itemcart_Tc5"/>
+      <class name="demo_case.hom_tc6"/>
+      <class name="demo_case.pau_tc7"/>
+      <class name="demo_case.mon_tc8"/>
+      
+    </classes> 
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

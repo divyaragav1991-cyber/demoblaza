@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="10" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-22T12:03:05 IST" name="Suite" finished-at="2026-03-22T12:03:42 IST" duration-ms="37098">
+    <groups>
+    </groups>
+    <test started-at="2026-03-22T12:03:05 IST" name="Test" finished-at="2026-03-22T12:03:42 IST" duration-ms="37098">
+      <class name="demo_case.Phone_Tc3">
+        <test-method signature="phone_verify()[pri:0, instance:demo_case.Phone_Tc3@3eb738bb]" started-at="2026-03-22T12:03:07 IST" name="phone_verify" finished-at="2026-03-22T12:03:11 IST" duration-ms="3914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- phone_verify -->
+      </class> <!-- demo_case.Phone_Tc3 -->
+      <class name="demo_case.login_Tc2">
+        <test-method signature="login_verifty()[pri:0, instance:demo_case.login_Tc2@233795b6]" started-at="2026-03-22T12:03:05 IST" name="login_verifty" finished-at="2026-03-22T12:03:07 IST" duration-ms="1982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_verifty -->
+      </class> <!-- demo_case.login_Tc2 -->
+      <class name="demo_case.pau_tc7">
+        <test-method signature="pur_verify()[pri:0, instance:demo_case.pau_tc7@6f03482]" started-at="2026-03-22T12:03:26 IST" name="pur_verify" finished-at="2026-03-22T12:03:29 IST" duration-ms="2875" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pur_verify -->
+      </class> <!-- demo_case.pau_tc7 -->
+      <class name="demo_case.mon_tc8">
+        <test-method signature="moni_verify()[pri:0, instance:demo_case.mon_tc8@9d5509a]" started-at="2026-03-22T12:03:29 IST" name="moni_verify" finished-at="2026-03-22T12:03:42 IST" duration-ms="13073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- moni_verify -->
+      </class> <!-- demo_case.mon_tc8 -->
+      <class name="demo_case.hom_tc6">
+        <test-method signature="page_verify()[pri:0, instance:demo_case.hom_tc6@185a6e9]" started-at="2026-03-22T12:03:23 IST" name="page_verify" finished-at="2026-03-22T12:03:26 IST" duration-ms="2433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- page_verify -->
+      </class> <!-- demo_case.hom_tc6 -->
+      <class name="demo_case.Reg_Tc1">
+        <test-method is-config="true" signature="lunch(java.lang.String)[pri:0, instance:demo_case.Reg_Tc1@662ac478]" started-at="2026-03-22T12:03:00 IST" name="lunch" finished-at="2026-03-22T12:03:05 IST" duration-ms="5051" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lunch -->
+        <test-method is-config="true" signature="terminate()[pri:0, instance:demo_case.Reg_Tc1@662ac478]" started-at="2026-03-22T12:03:42 IST" name="terminate" finished-at="2026-03-22T12:03:42 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- terminate -->
+      </class> <!-- demo_case.Reg_Tc1 -->
+      <class name="demo_case.itemcart_Tc5">
+        <test-method signature="itemincart_verify()[pri:0, instance:demo_case.itemcart_Tc5@1e800aaa]" started-at="2026-03-22T12:03:17 IST" name="itemincart_verify" finished-at="2026-03-22T12:03:23 IST" duration-ms="6024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- itemincart_verify -->
+      </class> <!-- demo_case.itemcart_Tc5 -->
+      <class name="demo_case.cart_Tc4">
+        <test-method signature="cart_verify()[pri:0, instance:demo_case.cart_Tc4@5bda8e08]" started-at="2026-03-22T12:03:11 IST" name="cart_verify" finished-at="2026-03-22T12:03:17 IST" duration-ms="6636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cart_verify -->
+      </class> <!-- demo_case.cart_Tc4 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
